@@ -9,9 +9,12 @@ import androidx.core.view.WindowInsetsCompat
 
 class MainActivity : AppCompatActivity() {
     val textView = findViewById<TextView>(R.id.txtDisplay) // Added text view to the main activity
-    while
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        var count = 7
+
+        while (count <= 7)
+            println 
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
